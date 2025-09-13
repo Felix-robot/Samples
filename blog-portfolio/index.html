@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Felix Yang — 个人博客</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">Felix Yang</div>
+      <nav class="nav">
+        <a href="#about">关于</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>学习中的全栈工程师</h1>
+      <p class="lead">
+        你好，我是 <strong>Felix Yang</strong>，目前<span id="grade"></span>。
+        我仍在系统学习计算机科学与工程实践，掌握的知识还不算多，但我对技术保持谦逊与热情，正在持续投入时间打磨基础、积累项目经验。
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">查看项目</a>
+        <a class="btn" href="../cnn-mnist/README.md">CNN 手写数字识别</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>关于我</h2>
+      <p class="muted">
+        我正在打好计算机基础（数据结构、算法、操作系统、网络）并结合项目实践提升工程能力。
+        目前主要关注 Web 全栈与机器学习的结合，也在持续学习嵌入式与机械结构的跨学科项目。面对不熟悉的领域，我更愿意从文档与源码入手，先把事情做对，再把事情做快。
+      </p>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>代表项目</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>CNN 手写数字识别</h3>
+          <p>使用 Keras/TensorFlow 训练并评估 MNIST 分类模型，提供预测可视化。</p>
+          <a class="btn small" href="../cnn-mnist/README.md">查看说明</a>
+        </article>
+        <article class="card">
+          <h3>博客（本页）</h3>
+          <p>苹果风格的极简设计，注重排版、留白与动效的细节打磨。</p>
+          <a class="btn small" href="#contact">联系我</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>联系</h2>
+      <ul class="contact-list">
+        <li>邮箱：<a href="mailto:yangzihao_666@163.com">yangzihao_666@163.com</a></li>
+        <li>QQ：<a href="tencent://message/?uin=3358672245&Menu=yes">3358672245</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year"></span> Felix Yang</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+<!--
+设计风格要点：
+- 干净留白、软阴影、圆角、微动效，整体简约。
+- 使用 Inter 字体（接近 SF Pro 的几何风格）。
+-->
+</html>
+
+
